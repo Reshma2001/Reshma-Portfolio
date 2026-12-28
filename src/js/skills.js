@@ -20,18 +20,15 @@ export default function Skills() {
           <motion.div class="skillCard" variants={FADE_UP}>
             <div class="skillTitle">Front-End</div>
             <div class="skills">
-              <div class="skill">HTML</div>
+              <div class="skill">HTML5</div>
               <div class="skill">CSS</div>
               <div class="skill">JavaScript</div>
+              <div class="skill">Ionic</div>
+              <div class="skill">Reactjs</div>
+              <div class="skill">TypeScript</div>
               <div class="skill">Bootstrap</div>
-            </div>
-          </motion.div>
-          <motion.div class="skillCard" variants={FADE_UP}>
-            <div class="skillTitle">Framworks</div>
-            <div class="skills">
-              <div class="skill">IonicFramework</div>
-              <div class="skill">Xamarin</div>
-              <div class="skill">React (Learning)</div>
+              <div class="skill">Tailwind CSS</div>
+              <div class="skill">REST API Integration</div>
             </div>
           </motion.div>
           <motion.div class="skillCard" variants={FADE_UP}>
@@ -39,6 +36,7 @@ export default function Skills() {
             <div class="skills">
               <div class="skill">C#</div>
               <div class="skill">.NET Framework</div>
+              <div class="skill">ASP .NET core</div>
             </div>
           </motion.div>
           <motion.div class="skillCard" variants={FADE_UP}>
@@ -51,15 +49,17 @@ export default function Skills() {
             <div class="skillTitle">Tools</div>
             <div class="skills">
               <div class="skill">Git</div>
+              <div class="skill">GitHub</div>
               <div class="skill">Visual Studio</div>
             </div>
           </motion.div>
           <motion.div class="skillCard" variants={FADE_UP}>
             <div class="skillTitle">Concepts</div>
             <div class="skills">
-              <div class="skill">OPPS</div>
-              <div class="skill">Responsive Design</div>
-              <div class="skill">Problem Solving</div>
+              <div class="skill">Component-Based Architecture</div>
+              <div class="skill">State Management</div>
+              <div class="skill">Responsive Web Design</div>
+              <div class="skill">DOM Manipulation</div>
             </div>
           </motion.div>
         </div>
