@@ -18,6 +18,32 @@ export default function Projects() {
         </motion.div>
         <div class="projectListContainer">
           <motion.div class="projectCard" variants={FADE_UP}>
+            <div class="projectType">Personal Project</div>
+            <div class="projectName">Finance Tracker</div>
+            <div class="projectDesc">
+              Built a responsive personal finance tracking web application using React and JavaScript,
+              featuring an interactive dashboard for transaction management, income and expense tracking, category organization,
+              and budget planning. Engineered a modular, component-based UI with customizable theme preferences,
+              smooth multi-page navigation via React Router, and reliable client-side data persistence using localStorage.
+              Managed version control on GitHub and deployed the live production build on Vercel.
+            </div>
+            <div class="knowledgeGain">
+              <div class="knowledge">React js</div>
+              <div class="knowledge">JavaScript</div>
+              <div class="knowledge">React Rounter</div>
+              <div class="knowledge">GitHub</div>
+              <div class="knowledge">Vite</div>
+              <div class="knowledge">Versel</div>
+            </div>
+            <a
+              class="profileLink"
+              href="https://financetracker-ivory.vercel.app/"
+              target="_blank"
+            >
+              https://financetracker-ivory.vercel.app/
+            </a>
+          </motion.div>
+          <motion.div class="projectCard" variants={FADE_UP}>
             <div class="projectType">Mini Project</div>
             <div class="projectName">Teaching Content for Students</div>
             <div class="projectDesc">
