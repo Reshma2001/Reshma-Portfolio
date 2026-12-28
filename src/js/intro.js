@@ -24,7 +24,7 @@ export default function Intro() {
               Reshma M.
             </motion.div>
             <motion.div class="role" variants={FADE_UP}>
-              FrontEnd Developer | Software Development Engineer I.
+              FrontEnd Developer | Software Developer.
             </motion.div>
           </div>
           <motion.div class="summaryText" variants={FADE_UP}>
